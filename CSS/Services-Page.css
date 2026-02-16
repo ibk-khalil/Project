@@ -1,0 +1,190 @@
+/* ===== SERVICES PAGE STYLES ===== */
+/* Specific styles for the Services page only */
+
+/* ===== SERVICES SECTION ===== */
+.services-section {
+  padding: 80px 20px;
+  background-color: var(--bg-light);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: var(--bg-white);
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  margin-bottom: 15px;
+  color: var(--text-dark);
+}
+
+.service-card p {
+  margin-bottom: 20px;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+.service-features {
+  list-style: none;
+  margin: 0;
+}
+
+.service-features li {
+  padding: 8px 0;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+
+/* ===== FEATURED PROPERTIES GRID ===== */
+.featured-properties {
+  padding: 80px 20px;
+  background-color: var(--bg-white);
+}
+
+.properties-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.property-card {
+  background: var(--bg-white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid var(--border-color);
+}
+
+.property-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+.property-card img {
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px 12px 0 0;
+}
+
+.property-info {
+  padding: 25px;
+}
+
+.property-info h3 {
+  margin-bottom: 8px;
+  color: var(--text-dark);
+  font-size: 1.2rem;
+}
+
+.property-info .location {
+  color: var(--primary-color);
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.property-info .price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 12px;
+}
+
+.property-info .description {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.property-info .btn {
+  width: 100%;
+  text-align: center;
+}
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  background: linear-gradient(135deg, #2563eb 0%, #0369a1 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.cta-section h2 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 2.5rem;
+}
+
+.cta-section p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .services-grid,
+  .properties-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: 25px;
+  }
+
+  .property-card img {
+    height: 200px;
+  }
+
+  .cta-section h2 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-section,
+  .featured-properties,
+  .cta-section {
+    padding: 40px 15px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .service-icon {
+    font-size: 2rem;
+  }
+
+  .property-info {
+    padding: 15px;
+  }
+
+  .property-info h3 {
+    font-size: 1rem;
+  }
+
+  .property-info .price {
+    font-size: 1.5rem;
+  }
+}

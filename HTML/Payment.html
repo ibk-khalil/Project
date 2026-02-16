@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Payment - LuxeRealty</title>
+    <link rel="stylesheet" href="../CSS/Global.css">
+    <link rel="stylesheet" href="../CSS/Payment-Page.css">
+</head>
+<body>
+    <!-- Navigation --> 
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" style="width: 60px; height: 60px;"><img src="/IMG/large.png" alt=""></div>
+            <input type="search" placeholder="Search properties..." class="nav-search">
+            <ul class="nav-menu">
+                <li><a href="Home.html" class="nav-link">Home</a></li>
+                <li><a href="Services.html" class="nav-link">Services</a></li>
+                <li><a href="Contacts.html" class="nav-link">Contact</a></li>
+                <li><a href="Payment.html" class="nav-link nav-cta active">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Secure Payment & Booking</h1>
+            <p>Complete your property purchase with confidence</p>
+        </div>
+    </section>
+
+    <!-- Payment Form Section -->
+    <section class="payment-section">
+        <div class="container">
+            <div class="payment-container">
+                <!-- Left Column: Payment Form -->
+                <div class="payment-form-wrapper">
+                    <h2>Payment Details</h2>
+                    <form id="paymentForm" class="payment-form">
+                        <!-- Personal Information -->
+                        <fieldset class="form-section">
+                            <legend>Personal Information</legend>
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="08066027725">
+                            </div>
+                        </fieldset>
+
+                        <!-- Property Selection -->
+                        <fieldset class="form-section">
+                            <legend>Select Property</legend>
+                            <div class="form-group">
+                                <label for="property">Choose a Property *</label>
+                                <select id="property" name="property" required>
+                                    <option value="">-- Select a Property --</option>
+                                    <option value="villa-miami">Luxury Beach Villa - Miami, FL ($2,500,000)</option>
+                                    <option value="penthouse-ny">Modern Penthouse - New York, NY ($3,800,000)</option>
+                                    <option value="estate-aspen">Country Estate - Aspen, Colorado ($1,950,000)</option>
+                                    <option value="home-la">Contemporary Home - Los Angeles, CA ($2,200,000)</option>
+                                    <option value="resort-hawaii">Oceanfront Resort - Hawaii ($5,500,000)</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- Address Information -->
+                        <fieldset class="form-section">
+                            <legend>Billing Address</legend>
+                            <div class="form-group">
+                                <label for="address">Street Address *</label>
+                                <input type="text" id="address" name="address" required placeholder="123 Main Street">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City *</label>
+                                    <input type="text" id="city" name="city" required placeholder="New York">
+                                </div>
+                                <div class="form-group">
+                                    <label for="state">State *</label>
+                                    <input type="text" id="state" name="state" required placeholder="NY">
+                                </div>
+                                <div class="form-group">
+                                    <label for="zip">ZIP Code *</label>
+                                    <input type="text" id="zip" name="zip" required placeholder="10001">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Payment Method -->
+                        <fieldset class="form-section">
+                            <legend>Payment Method</legend>
+                            <div class="payment-method-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="paymentMethod" value="credit-card" checked>
+                                    <span>Credit Card</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="paymentMethod" value="bank-transfer">
+                                    <span>Bank Transfer</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="paymentMethod" value="wire-transfer">
+                                    <span>Wire Transfer</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- Credit Card Details -->
+                        <fieldset class="form-section" id="creditCardFields">
+                            <legend>Credit Card Information</legend>
+                            <div class="form-group">
+                                <label for="cardName">Name on Card *</label>
+                                <input type="text" id="cardName" name="cardName" placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="cardNumber">Card Number *</label>
+                                <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="expiry">Expiration Date *</label>
+                                    <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cvv">CVV *</label>
+                                    <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <!-- Deposit Amount -->
+                        <fieldset class="form-section">
+                            <legend>Deposit Amount</legend>
+                            <div class="form-group">
+                                <label for="depositAmount">Earnest Money Deposit (%) *</label>
+                                <select id="depositAmount" name="depositAmount" required>
+                                    <option value="">-- Select Deposit Amount --</option>
+                                    <option value="5">5% - $125,000</option>
+                                    <option value="10">10% - $250,000</option>
+                                    <option value="15">15% - $375,000</option>
+                                    <option value="20">20% - $500,000</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- Terms & Conditions -->
+                        <fieldset class="form-section">
+                            <legend>Agreement</legend>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span>I agree to the Terms & Conditions and Privacy Policy</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="financing" name="financing">
+                                <span>I need financing assistance</span>
+                            </label>
+                        </fieldset>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-large">Complete Payment</button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Order Summary -->
+                <div class="order-summary">
+                    <h2>Order Summary</h2>
+                    <div class="summary-box">
+                        <div id="propertyDetails" class="property-details">
+                            <p class="text-muted">Select a property to see details</p>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row">
+                            <span>Property Price:</span>
+                            <span class="price" id="priceDisplay">$0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Earnest Money (%):</span>
+                            <span id="depositPercentDisplay">0%</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Deposit Amount:</span>
+                            <span class="price" id="depositAmountDisplay">$0</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-row total">
+                            <span>Total Due Today:</span>
+                            <span class="price" id="totalDisplay">$0</span>
+                        </div>
+
+                        <div class="security-info">
+                            <p>🔒 <strong>100% Secure</strong></p>
+                            <p>All transactions are encrypted and secured using industry-standard SSL technology.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-support">
+                        <h3>Need Help?</h3>
+                        <p>Contact our sales team</p>
+                        <p><strong>Phone:</strong> 08066027725</p>
+                        <p><strong>Email:</strong> sales@luxerealty.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>LuxeRealty</h4>
+                    <p>Your trusted partner in luxury real estate</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="Services.html">Services</a></li>
+                        <li><a href="Contacts.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: info@luxerealty.com</p>
+                    <p>Phone: 08066027725</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxeRealty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
